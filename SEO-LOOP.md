@@ -8,6 +8,8 @@ Deploy only when a tick changed site files; batch small changes. Doctrine still 
 
 ## Queue
 
+- [ ] Bing URL Submission, 100/day, quota resets ~19:15 EST. Ranked list in scratchpad bing_all.txt (home, john-kiriakou, top-click pages, then longest articles). Done: 1-99 (2026-12-05 17:13). Next: 100-199.
+
 - [ ] (tomorrow, cap used today) GSC: request indexing for 10 priority URLs (daily cap). Order: /, /wiki/john-kiriakou/, then top-click pages, then big crawled-not-indexed entities. Track done URLs in the scratch list below.
 - [x] 2026-12-05 GSC performance: retitled gust-avrakotos, david-rockefeller-bahrain, kiriakou-gastrectomy (+diabetes); heather already done. The rest of the low-CTR set is a position problem (rank ~8), not a title problem.  export queries with 200+ impressions and CTR under 2%; retitle/re-deck those pages to match the query wording.
 - [x] SKIPPED (needs paid Pro plan; .md copies already exist) AI: turn on Cloudflare "Markdown for Agents" if it's free (serves .md to bots asking for text/markdown).

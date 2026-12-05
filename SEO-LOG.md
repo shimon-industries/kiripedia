@@ -2689,3 +2689,4 @@ cluster (~2,500 combined), "john kiriakou" itself still at position ~51.
 - Signed in (Google: shimon.industries), site verified by the existing msvalidate meta tag.
 - Finding: Bing had discovered only 51 URLs (RSS + sitemap index from 9/27) and KiriPedia had 0 Copilot/partner AI citations in 3 months. Bing feeds ChatGPT search and Copilot, so this is the AI-visibility bottleneck.
 - Submitted https://www.kiripedia.org/sitemap-0.xml directly (status: processing).
+- Bing URL Submission: 99 priority URLs sent (home, john-kiriakou, top pages, biggest articles). 100/day cap.
