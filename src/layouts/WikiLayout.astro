@@ -1,6 +1,5 @@
 ---
 import '../styles/wiki.css';
-import Analytics from '@vercel/analytics/astro';
 import SEO from '../components/SEO.astro';
 const { title, seoTitle, titleQualifier, description, image, type, robots, markdownURL } = Astro.props;
 ---
@@ -131,7 +130,6 @@ const { title, seoTitle, titleQualifier, description, image, type, robots, markd
       </footer>
     </main>
   </div>
-  <Analytics />
 
   {/* Header search typeahead — lazy-loads pagefind on first focus and shows
       live suggestions as you type. Wikipedia-style: title + short description,
