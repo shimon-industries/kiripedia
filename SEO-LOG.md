@@ -2690,3 +2690,10 @@ cluster (~2,500 combined), "john kiriakou" itself still at position ~51.
 - Finding: Bing had discovered only 51 URLs (RSS + sitemap index from 9/27) and KiriPedia had 0 Copilot/partner AI citations in 3 months. Bing feeds ChatGPT search and Copilot, so this is the AI-visibility bottleneck.
 - Submitted https://www.kiripedia.org/sitemap-0.xml directly (status: processing).
 - Bing URL Submission: 99 priority URLs sent (home, john-kiriakou, top pages, biggest articles). 100/day cap.
+
+## 2026-12-05 evening: audit fixes (3 Sonnet audits: writing, tech, corpus)
+- Tech: lead infobox image eager + fetchpriority high; Article JSON-LD citations deduped by source and capped at 25 (john-kiriakou page 850 KB -> 661 KB); redirect stubs out of sitemap; immutable cache on /_astro, 7-day on /images; .md copies no longer noindex (canonical header kept) so AI bots can use them; llms.txt cut 582 KB -> 8 KB, full index moved to llms-full.txt; 404 noindex.
+- Merged 19 duplicate clusters (20 files absorbed) with 301s; checked every absorbed citation: survivors kept all facts.
+- Broken wikilinks: 0 dead (was 45+ slugs); 8 repointed, rest unlinked to plain text.
+- 46 duplicate "See also" headings merged.
+- Audit lists saved in seo-audit/.

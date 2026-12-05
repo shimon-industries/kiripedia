@@ -8,6 +8,12 @@ Deploy only when a tick changed site files; batch small changes. Doctrine still 
 
 ## Queue
 
+- [x] 2026-12-05 MERGE duplicates (audit 2026-12-05, seo-audit/cand.json). Survivor first: panquake<-pan-quake; death-threats-against-kiriakou<-kiriakou-death-threats,the-2007-death-threats; asset-acquisition-cycle<-the-asset-recruitment-cycle; the-clinton-asset-purge<-the-clinton-era-asset-cull; israeli-intelligence-in-united-states<-israeli-espionage-in-the-united-states; james-angleton<-james-jesus-angleton; mark-lanzalotti<-mark-lanzotti; the-mi5-model-for-america<-the-mi5-model; trumps-supreme-court-appointees/the-trump-appointees-to-the-court; truck-and-cat-in-the-hat<-the-cat-in-the-hat-and-truck; security-finance-and-medical<-security-medical-and-finance; rdap<-rdap-program; rhodes-jewish-deportation-family-story<-rhodes-jewish-deportation; the-latin-american-newspaper-prediction<-the-chilean-newspaper-prediction; advanced-counterterrorism-operations<-...-course; the-nineteen-intelligence-agencies<-intelligence-agencies; bab-el-mandeb<-bab-al-mandab; pillow-talk-disclosure-case<-the-pillow-talk-leak-case; state-department-cover-agreement<-the-state-department-cover-investigation. Keep every quote+cite, add 301 in astro.config.mjs redirects, repoint inbound links.
+- [x] 2026-12-05 Fix 45 broken wikilinks (seo-audit/broken.json): underscore typos -> hyphens, missing targets -> repoint or unlink.
+- [ ] Link 352 orphan articles (300+ words) from their best parent (seo-audit/orphans_with_suggestions.txt), one sentence or See also line each, verified relevant.
+- [x] 2026-12-05 (46 dupes merged, 0 truly empty) Remove 48 duplicate and 42 empty "## See also" sections (scriptable).
+- [ ] Fold 17 stray tiny categories (<=3 articles) into main ones.
+- [ ] LATER/bigger: rewrite ledes to define the subject neutrally first (~1,700 pages); replace formulaic H2s ("The answer", "The verdict"); resize 592 images over 400 KB.
 - [ ] Bing URL Submission, 100/day, quota resets ~19:15 EST. Ranked list in scratchpad bing_all.txt (home, john-kiriakou, top-click pages, then longest articles). Done: 1-99 (2026-12-05 17:13). Next: 100-199.
 
 - [ ] (tomorrow, cap used today) GSC: request indexing for 10 priority URLs (daily cap). Order: /, /wiki/john-kiriakou/, then top-click pages, then big crawled-not-indexed entities. Track done URLs in the scratch list below.
