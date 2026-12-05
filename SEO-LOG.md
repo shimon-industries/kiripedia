@@ -2671,3 +2671,11 @@ gastrectomy) had dropped out of the index as "Blocked due to other 4xx issue" (5
 2.63K clicks, 56.7K impressions, avg position 8.2. Biggest low-CTR queries: "heather kiriakou"
 (7,356 imp, 0.7% CTR, pos 8.6), "john kiriakou wife" (2,994), the stomach/gastrectomy
 cluster (~2,500 combined), "john kiriakou" itself still at position ~51.
+
+## 2026-12-05 (evening): search titles for every indexable article
+
+- All 1,876 indexable articles now carry a `seoTitle` (was 169). Each has the entity name first and a hook from Kiriakou's account, so it isn't a bare headword losing to Wikipedia. Contested claims are attributed ("per Kiriakou", "he says").
+- 71 were hand-written, the rest drafted by Sonnet from deck and summary, auto-checked (length 28-60, no dashes, YAML parses) and spot-reviewed. Fixed: roger-waters ("second mortgage"), alexa, haiti, netanyahu-nuclear-threat-to-trump, the-thirty-seven-analysts, harry-truman-israel-regret, mek, cia-big-tech-revolving-door.
+- heather-kiriakou retitled for "john kiriakou wife" (2,994 impressions): "Heather Kiriakou: the wife who lost her CIA job over John".
+- GSC: Validate fix started on "Blocked due to other 4xx" (519). Sitemap resubmitted. IndexNow pinged 2,087 URLs.
+- Watch: CTR and the crawled-not-indexed count (600) over the next 2-4 weeks.
