@@ -2633,3 +2633,41 @@ count grows instead of shrinking, something has started emitting unslashed URLs 
 - Backlinks (Reddit, show notes, Kiriakou sharing the site) — still the ceiling for his name.
 - Wikidata item for KiriPedia (draft ready).
 - Singapore traffic: confirm bots before any firewall rule.
+
+## 2026-12-05 — back online on Cloudflare, recovery pass
+
+### What happened
+
+Vercel paused the whole team on 2026-11-17 for Hobby fair use (edge requests) until
+2026-12-17, so every page returned 402. Google kept crawling through it: by Dec 4–5 the
+homepage and the top articles (Jean Gately, Wonder Bread, Heather Kiriakou, John Kiriakou,
+gastrectomy) had dropped out of the index as "Blocked due to other 4xx issue" (519 pages).
+
+### Fixes shipped
+
+- Hosting moved to Cloudflare Pages (shimon.industries account, project `kiripedia`).
+  DNS zone moved to Cloudflare; nameservers changed in Vercel's domain panel.
+  Redirects/headers ported to `public/_redirects` / `public/_headers`.
+- Bare `kiripedia.org` now 301s to `www` (Cloudflare redirect rule); before, both served 200.
+- Vercel analytics script removed (it 404'd on every page); Cloudflare Web Analytics enabled.
+- Sitemap resubmitted in GSC; IndexNow resubmitted all 2,175 URLs.
+- Priority recrawl requested (URL Inspection, daily cap of 10): home, jean-gately,
+  israel-boyd-wonder-bread-story, heather-kiriakou, john-kiriakou, kiriakou-gastrectomy,
+  below-worlds-end, hummus, mark-lanzalotti.
+- **87 thin articles (<150 body words, zero clicks in 90 days) set `noindex: true`** and the
+  sitemap now skips every noindex article. A Sonnet probe tried to enrich three of them and
+  found the corpus has nothing more that is Kiriakou's own speech (two were other panelists),
+  so thin here mostly means "not enough source", and enrichment is not the fix. Seven thin
+  pages that earned a click stay indexed.
+- `plato-kacheris` spelling stub merged into `plato-cacheris` (DYK line carried over) + redirect.
+  `plato-cacheras` and two duplicated transcript slugs redirected. Remaining GSC 404s are
+  transcripts deliberately removed; left as 404.
+- 26 citation timestamps written as `MM:SS:00` (read as hours) fixed to `MM:SS`.
+- seoTitle + deck added where queries showed impressions and no clicks: savas-kalenderidis,
+  below-worlds-end, pisces-prison-gang, welch-45.
+
+### Numbers at the time (GSC, 90 days)
+
+2.63K clicks, 56.7K impressions, avg position 8.2. Biggest low-CTR queries: "heather kiriakou"
+(7,356 imp, 0.7% CTR, pos 8.6), "john kiriakou wife" (2,994), the stomach/gastrectomy
+cluster (~2,500 combined), "john kiriakou" itself still at position ~51.

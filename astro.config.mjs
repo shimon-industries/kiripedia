@@ -2,7 +2,7 @@ import { defineConfig } from 'astro/config';
 import mdx from '@astrojs/mdx';
 import sitemap from '@astrojs/sitemap';
 import trailingSlashLinks from './tools/astro-trailing-slash.mjs';
-import { readFileSync } from 'node:fs';
+import { readFileSync, readdirSync } from 'node:fs';
 
 // Real per-article modified dates (last git commit), so the sitemap advertises
 // genuine freshness per URL instead of stamping the whole corpus "changed
@@ -12,6 +12,16 @@ let articleDates = {};
 try {
   articleDates = JSON.parse(readFileSync(new URL('./src/data/article-dates.json', import.meta.url), 'utf8'));
 } catch { /* keep {} — falls back to build-time lastmod below */ }
+
+// Articles flagged `noindex: true` are kept out of the sitemap as well as
+// carrying a robots noindex tag; advertising a page and then refusing it
+// wastes crawl budget and reads as a mixed signal.
+const noindexSlugs = new Set(
+  readdirSync(new URL('./src/content/articles/', import.meta.url))
+    .filter((f) => /\.mdx?$/.test(f))
+    .filter((f) => /^noindex:\s*true\s*$/m.test(readFileSync(new URL(`./src/content/articles/${f}`, import.meta.url), 'utf8').split('\n---')[0]))
+    .map((f) => f.replace(/\.mdx?$/, '')),
+);
 
 export default defineConfig({
   site: 'https://www.kiripedia.org',
@@ -94,6 +104,7 @@ export default defineConfig({
       // told to discard. The /sources/ index itself stays: it is indexable and
       // is the entry point to the transcript corpus.
       filter: (page) =>
+        !noindexSlugs.has((page.match(/\/wiki\/([^/]+)\/?$/) || [])[1]) &&
         !/\/(search|random|needs-image|on-this-day|special\/all-pages)\/?$/.test(page) &&
         !/\/sources\/[^/]+\/?$/.test(page),
       // Articles and stable browse pages get higher priority + weekly cadence.
