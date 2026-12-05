@@ -2684,3 +2684,8 @@ cluster (~2,500 combined), "john kiriakou" itself still at position ~51.
 - Retitled gust-avrakotos ("Charlie Wilson's War CIA officer", query at pos 12.9), david-rockefeller-bahrain (first name for "david rockefeller saddam hussein"), kiriakou-gastrectomy (+diabetes).
 - llms.txt: new "Frequently asked about John Kiriakou" section (wife, stomach, prison, Abu Zubaydah, waterboarding, Gately) in tools/gen-llms-txt.mjs.
 - Cloudflare Markdown for Agents needs a paid plan: skipped.
+
+## 2026-12-05 Bing Webmaster Tools
+- Signed in (Google: shimon.industries), site verified by the existing msvalidate meta tag.
+- Finding: Bing had discovered only 51 URLs (RSS + sitemap index from 9/27) and KiriPedia had 0 Copilot/partner AI citations in 3 months. Bing feeds ChatGPT search and Copilot, so this is the AI-visibility bottleneck.
+- Submitted https://www.kiripedia.org/sitemap-0.xml directly (status: processing).

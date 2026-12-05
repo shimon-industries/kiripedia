@@ -14,11 +14,10 @@ Deploy only when a tick changed site files; batch small changes. Doctrine still 
 - [x] 2026-12-05 AI: llms.txt: add a "Most-asked questions" section linking the pages that answer the top GSC questions (wife, stomach, prison, Abu Zubaydah, waterboarding).
 - [x] CHECKED 2026-12-05: top ledes already open with a direct who/what answer. AI: direct-answer first sentence on the top 50 pages by impressions (who/what + Kiriakou's one-line verdict), so chatbots can quote it.
 - [x] CHECKED: every article already has See also + Related blocks (~19 wiki links each). Internal links: link the 378 crawled-not-indexed articles from relevant high-traffic articles and category hubs.
-- [ ] NEEDS PEDRO: sign in to Bing Webmaster Tools (not signed in on Chrome). Bing Webmaster Tools: check index coverage (ChatGPT search runs on Bing).
+- [x] 2026-12-05 Bing Webmaster: signed in via shimon.industries Google, verified (existing msvalidate tag). Bing knew only 51 URLs (old sitemap index read once 9/27) and 0 AI citations. Submitted sitemap-0.xml (2,000+ URLs). Recheck discovered count + AI Performance in 2 days. Bing Webmaster Tools: check index coverage (ChatGPT search runs on Bing).
 - [ ] LOW (Google shows FAQ rich results only for gov/health sites since 2023) People-also-ask: FAQ blocks (Kiriakou-sourced answers) on john-kiriakou, heather-kiriakou, kiriakou-gastrectomy, fci-loretto.
 
 ## Recrawl requests done
 
 ## Needs Pedro
-- Bing Webmaster Tools sign-in.
 - Wikidata item for KiriPedia, and backlinks (Reddit, his own channels linking to kiripedia.org) are the real traffic levers now.
