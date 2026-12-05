@@ -110,6 +110,15 @@ out += `
 
 ${keyLinks}
 
+## Frequently asked about John Kiriakou
+
+- Who is John Kiriakou's wife? His second wife, Heather Kiriakou, was a senior CIA analyst who lost her job for being married to him; they divorced around 2018. ${SITE}/wiki/heather-kiriakou/
+- Does John Kiriakou have a stomach? No. He had it removed in 2022 to reverse type 2 diabetes and lost 55 kilos. ${SITE}/wiki/kiriakou-gastrectomy/
+- Why did John Kiriakou go to prison? He was the first CIA officer to publicly confirm the torture program (ABC News, December 2007), was later prosecuted, took a plea, and served 23 months of a 30-month sentence at FCI Loretto. ${SITE}/wiki/cia-torture-program-whistleblowing/ and ${SITE}/wiki/fci-loretto/
+- Who was Abu Zubaydah? The detainee Kiriakou's CIA team captured in Pakistan in March 2002, and the first subject of the enhanced interrogation program. ${SITE}/wiki/abu-zubaydah/
+- What does Kiriakou say about waterboarding? That it is torture, and was official U.S. policy approved by the president. ${SITE}/wiki/waterboarding/
+- Who was Jean (Gene) Gately? The officer who commanded the 1961 Bay of Pigs, still serving decades later beside Kiriakou in Pakistan. ${SITE}/wiki/jean-gately/
+
 ## Full article index
 `;
 

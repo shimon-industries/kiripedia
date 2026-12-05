@@ -2679,3 +2679,8 @@ cluster (~2,500 combined), "john kiriakou" itself still at position ~51.
 - heather-kiriakou retitled for "john kiriakou wife" (2,994 impressions): "Heather Kiriakou: the wife who lost her CIA job over John".
 - GSC: Validate fix started on "Blocked due to other 4xx" (519). Sitemap resubmitted. IndexNow pinged 2,087 URLs.
 - Watch: CTR and the crawled-not-indexed count (600) over the next 2-4 weeks.
+
+## 2026-12-05 (loop tick 1)
+- Retitled gust-avrakotos ("Charlie Wilson's War CIA officer", query at pos 12.9), david-rockefeller-bahrain (first name for "david rockefeller saddam hussein"), kiriakou-gastrectomy (+diabetes).
+- llms.txt: new "Frequently asked about John Kiriakou" section (wife, stomach, prison, Abu Zubaydah, waterboarding, Gately) in tools/gen-llms-txt.mjs.
+- Cloudflare Markdown for Agents needs a paid plan: skipped.
