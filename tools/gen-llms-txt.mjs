@@ -97,12 +97,12 @@ Every article is also available as plain Markdown at ${SITE}/wiki/<slug>.md, wit
 ## Browse
 
 - [All articles](${SITE}/special/all-pages)
-- [Source recordings index](${SITE}/sources) — every interview/podcast the claims are drawn from
-- [About KiriPedia](${SITE}/about) — how the site is made and its editorial rules
+- [Source recordings index](${SITE}/sources/) — every interview/podcast the claims are drawn from
+- [About KiriPedia](${SITE}/about/) — how the site is made and its editorial rules
 `;
 
 for (const c of cats) {
-  out += `- [${c}](${SITE}/category/${c.toLowerCase()})\n`;
+  out += `- [${c}](${SITE}/category/${encodeURIComponent(c.toLowerCase())}/)\n`;
 }
 
 out += `
@@ -121,6 +121,7 @@ ${keyLinks}
 
 ## Full article index
 `;
+const head = out;
 
 for (const c of cats) {
   out += `\n### ${c}\n\n`;
@@ -135,5 +136,7 @@ if (articles.length === 0 && existsSync(OUT)) {
   process.exit(0);
 }
 
-writeFileSync(OUT, out);
+writeFileSync(OUT.replace(/llms\.txt$/, 'llms-full.txt'), out);
+// llms.txt stays small (most LLM fetchers truncate long files); the full index lives in llms-full.txt.
+writeFileSync(OUT, head.replace(/## Full article index\n$/, `## Full article index\n\nAll ${articles.length} articles, one line each: ${SITE}/llms-full.txt\n`));
 console.log(`llms.txt: wrote ${articles.length} articles across ${cats.length} categories → public/llms.txt`);

@@ -23,6 +23,11 @@ const noindexSlugs = new Set(
     .map((f) => f.replace(/\.mdx?$/, '')),
 );
 
+// Slugs that only redirect (keys of the redirects map below): keep them out of the sitemap.
+const redirectSlugs = new Set(
+  [...readFileSync(new URL(import.meta.url), 'utf8').matchAll(/^\s*'\/wiki\/([^'\/]+)\/?'\s*:/gm)].map((m) => m[1]),
+);
+
 export default defineConfig({
   site: 'https://www.kiripedia.org',
   // One canonical URL shape for the whole site. Canonical tags, JSON-LD and the
@@ -105,6 +110,7 @@ export default defineConfig({
       // is the entry point to the transcript corpus.
       filter: (page) =>
         !noindexSlugs.has((page.match(/\/wiki\/([^/]+)\/?$/) || [])[1]) &&
+        !redirectSlugs.has((page.match(/\/wiki\/([^/]+)\/?$/) || [])[1]) &&
         !/\/(search|random|needs-image|on-this-day|special\/all-pages)\/?$/.test(page) &&
         !/\/sources\/[^/]+\/?$/.test(page),
       // Articles and stable browse pages get higher priority + weekly cadence.

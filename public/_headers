@@ -1,4 +1,12 @@
 /wiki/:slug.md
   Content-Type: text/markdown; charset=utf-8
-  X-Robots-Tag: noindex
   Link: <https://www.kiripedia.org/wiki/:slug/>; rel="canonical"
+
+/_astro/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/images/*
+  Cache-Control: public, max-age=604800
+
+/pagefind/*
+  Cache-Control: public, max-age=3600

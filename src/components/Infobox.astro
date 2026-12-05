@@ -15,7 +15,7 @@ function mdLite(s) {
   <div class="infobox-title">{title}</div>
   {image ? (
     <div class="infobox-image">
-      <img src={image} alt={imageCaption || title} loading="lazy" />
+      <img src={image} alt={imageCaption || title} loading="eager" fetchpriority="high" decoding="async" />
       {imageCaption && <div class="infobox-image-caption">{imageCaption}</div>}
     </div>
   ) : (
