@@ -12,9 +12,13 @@ Deploy only when a tick changed site files; batch small changes. Doctrine still 
 - [x] 2026-12-05 GSC performance: retitled gust-avrakotos, david-rockefeller-bahrain, kiriakou-gastrectomy (+diabetes); heather already done. The rest of the low-CTR set is a position problem (rank ~8), not a title problem.  export queries with 200+ impressions and CTR under 2%; retitle/re-deck those pages to match the query wording.
 - [x] SKIPPED (needs paid Pro plan; .md copies already exist) AI: turn on Cloudflare "Markdown for Agents" if it's free (serves .md to bots asking for text/markdown).
 - [x] 2026-12-05 AI: llms.txt: add a "Most-asked questions" section linking the pages that answer the top GSC questions (wife, stomach, prison, Abu Zubaydah, waterboarding).
-- [ ] AI: direct-answer first sentence on the top 50 pages by impressions (who/what + Kiriakou's one-line verdict), so chatbots can quote it.
-- [ ] Internal links: link the 378 crawled-not-indexed articles from relevant high-traffic articles and category hubs.
-- [ ] Bing Webmaster Tools: check index coverage (ChatGPT search runs on Bing).
-- [ ] People-also-ask: FAQ blocks (Kiriakou-sourced answers) on john-kiriakou, heather-kiriakou, kiriakou-gastrectomy, fci-loretto.
+- [x] CHECKED 2026-12-05: top ledes already open with a direct who/what answer. AI: direct-answer first sentence on the top 50 pages by impressions (who/what + Kiriakou's one-line verdict), so chatbots can quote it.
+- [x] CHECKED: every article already has See also + Related blocks (~19 wiki links each). Internal links: link the 378 crawled-not-indexed articles from relevant high-traffic articles and category hubs.
+- [ ] NEEDS PEDRO: sign in to Bing Webmaster Tools (not signed in on Chrome). Bing Webmaster Tools: check index coverage (ChatGPT search runs on Bing).
+- [ ] LOW (Google shows FAQ rich results only for gov/health sites since 2023) People-also-ask: FAQ blocks (Kiriakou-sourced answers) on john-kiriakou, heather-kiriakou, kiriakou-gastrectomy, fci-loretto.
 
 ## Recrawl requests done
+
+## Needs Pedro
+- Bing Webmaster Tools sign-in.
+- Wikidata item for KiriPedia, and backlinks (Reddit, his own channels linking to kiripedia.org) are the real traffic levers now.
